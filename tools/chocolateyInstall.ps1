@@ -1,9 +1,9 @@
 ﻿$packageName = 'k-litecodecpack-standard'
 $installerType = 'exe'
-$url = 'https://files3.codecguide.com/K-Lite_Codec_Pack_2010_Standard.exe'
+$url = 'https://files3.codecguide.com/K-Lite_Codec_Pack_2020_Standard.exe'
 $silentArgs = '/VERYSILENT /NORESTART'
                                          
-$checksum = '131caed9339b49462093158a2325c9c5'
+$checksum = 'a73a429ab4a2091f42d0b181b5f9efe2'
 
 $checksumType = 'md5'
  
